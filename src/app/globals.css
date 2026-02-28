@@ -1,0 +1,14 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #0891B2;
+  --secondary: #84CC16;
+}
+
+body {
+  font-family: 'Nunito', sans-serif;
+}
